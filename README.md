@@ -1,21 +1,21 @@
-# Card Design
+# card_design
 
-Card Design is a Flutter web project containing reusable examples of card-based user interface components.
+Flutter web application showcasing five reusable card UI components (`CardDesign`, `FoodCard`, `LoremCard`, `AwanCard`, and `TitleCard`).
 
-## Requirements
+## Prerequisites
 
-- Flutter SDK compatible with Dart `>=3.4.4 <4.0.0`
-- A supported web browser
+- Flutter SDK (Dart SDK `>=3.4.4 <4.0.0`)
+- Chrome or another Flutter-supported web browser
 
-## Setup
+## Getting Started
 
-Install project dependencies:
+Install dependencies:
 
 ```sh
 flutter pub get
 ```
 
-Run the project in a web browser:
+Run the application in Chrome:
 
 ```sh
 flutter run -d chrome
@@ -23,16 +23,22 @@ flutter run -d chrome
 
 ## Build
 
-Create a production web build:
+Generate a production web bundle in `build/web`:
 
 ```sh
 flutter build web
 ```
 
-The generated files are stored in `build/web`.
+## Code Analysis
+
+Run static analysis:
+
+```sh
+flutter analyze
+```
 
 ## Project Structure
 
-- `lib/`: Flutter application source code and card components
-- `assets/`: Image assets used by the components
-- `web/`: Web platform configuration and static files
+- `lib/` — Application entry point (`main.dart`) and card widget implementations (`awan_card.dart`, `food_card.dart`, `lorem_card.dart`, `menu_card.dart`, `title_card.dart`)
+- `assets/` — Static image assets declared in `pubspec.yaml`
+- `web/` — Web entrypoint and platform configuration
